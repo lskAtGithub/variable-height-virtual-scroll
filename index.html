@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>不定高虚拟滚动演示</title>
+  <style>
+    #container {
+      width: max(60vw, 80px);
+      margin: 150px auto;
+      height: 600px;
+      overflow-y: auto;
+      position: relative;
+      border: 1px solid #ccc;
+    }
+
+    #phantom {
+      width: 1px;
+    }
+
+    #list {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+    }
+
+    .item {
+      box-sizing: border-box;
+      border-bottom: 1px solid #eee;
+      padding: 8px;
+      background: #fff;
+      word-break: break-all;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="container">
+    <div id="phantom"></div>
+    <div id="list"></div>
+  </div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+
+</html>
